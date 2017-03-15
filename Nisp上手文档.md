@@ -81,7 +81,7 @@ var sandbox = {
 
 var exp = [":", 1, 2];
 
-nisp(exp, sandbox); // => 
+nisp(exp, sandbox); // => {1:2}
 ```
 
 
